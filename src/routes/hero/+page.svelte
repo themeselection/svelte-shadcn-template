@@ -2,9 +2,13 @@
   import { Button } from '$lib/components/ui/button';
   import { Badge } from '$lib/components/ui/badge';
   import {ArrowRight} from '@lucide/svelte';
+  import { toggleMode } from 'mode-watcher';
 </script>
 
 <section class="max-w-7xl mx-auto flex flex-col items-center justify-center gap-6 py-24 md:py-32 text-center lg:py-40">
+ <Button onclick={toggleMode} variant="outline">
+  Toggle Dark Mode
+</Button>
   <Badge variant="secondary" class="mb-4">
     <span class="mr-2 rounded-full bg-primary px-1.5 py-0.5 text-xs font-semibold text-primary-foreground">New</span>
     SvelteKit 2.0 is out!
